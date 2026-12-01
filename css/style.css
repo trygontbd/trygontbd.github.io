@@ -158,3 +158,8 @@ figcaption {
 .maintitle {
     font-family: "BBH Bogle", sans-serif;
 }
+
+.video-wrapper {
+    display: flex;
+    justify-content: center;
+  }
